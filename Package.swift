@@ -14,8 +14,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "HopprSDK",
-            url: "https://github.com/hoppr/swift-package-manager-ios-hoppr/releases/download/2.0.1/HopprSDK.xcframework.zip",
-            checksum: "f2efa9f27171147872fcf40a6f6a8cab9d1b75d30d2b56a1c610b8bc42a7901c"
+            url: "https://github.com/hoppr/swift-package-manager-ios-hoppr/releases/download/2.0.7/HopprSDK.xcframework.zip",
+            checksum: "fa5c1c34dd4d2018e681e283eff839f240974e7da7f830537225ed0a3dd273cf"
         ),
     ]
 )
