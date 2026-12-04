@@ -1,16 +1,16 @@
 # Hoppr SDK for iOS and tvOS
 
-Swift Package of the Hoppr SDK 2.0.7 (iOS 16+, tvOS 16+).
+Swift Package of the Hoppr SDK 2.0.11-dev (iOS 16+, tvOS 16+).
 
 ## Installation
 
 In Xcode: File > Add Package Dependencies, enter
-`https://github.com/hoppr/swift-package-manager-ios-hoppr.git` and pick version 2.0.7.
+`https://github.com/hoppr/swift-package-manager-ios-hoppr.git` and pick version 2.0.11-dev.
 
 Or in `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/hoppr/swift-package-manager-ios-hoppr.git", from: "2.0.7")
+.package(url: "https://github.com/hoppr/swift-package-manager-ios-hoppr.git", from: "2.0.11-dev")
 ```
 
 ## Usage
